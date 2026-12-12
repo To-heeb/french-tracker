@@ -126,6 +126,7 @@
 
     <div class="config-row">
         <select id="attemptSelector" onchange="changeAttempts(this.value)">
+            <option value="2">2 Attempts</option>
             <option value="3">3 Attempts</option>
             <option value="5">5 Attempts</option>
             <option value="10" selected>10 Attempts</option>
@@ -147,6 +148,7 @@
 </div>
 
 <script>
+    const exerciseNumbers = [...Array.from({ length: 40 }, (_, i) => i + 1), 43, 44, 45, 46, 47, 48, 194, 195];
     window.section = 'CE';
     window.attemptsCount = 5;
     window.hideDone = false;
@@ -215,7 +217,7 @@
         const search = document.getElementById('searchInput').value;
         list.innerHTML = '';
 
-        for (let i = 1; i <= 40; i++) {
+        for (const i of exerciseNumbers) {
             const exId = `${window.section}${i}`;
             const done = isRowDone(exId);
             if (window.hideDone && done) continue;
@@ -236,7 +238,7 @@
     }
 
     function updateProgress() {
-        const total = 80 * window.attemptsCount;
+        const total = exerciseNumbers.length * 2 * window.attemptsCount;
         const current = Object.keys(window.data).filter(k => {
             const attNum = parseInt(k.split('_')[1]);
             return window.data[k] && attNum <= window.attemptsCount;

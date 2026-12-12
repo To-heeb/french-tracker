@@ -25,12 +25,12 @@ Use **New Day Reset** to clear the checklist. If every task was completed before
 
 ### TCF Master Tracker
 
-`comprehension.html` is the recommended TCF tracker. It tracks repeated practice across 40 reading exercises and 40 listening exercises.
+`comprehension.html` is the recommended TCF tracker. It tracks repeated practice across 48 reading exercises and 48 listening exercises (series 1–40, 43–48, 194, and 195).
 
 Features:
 
 - Separate reading (CE) and listening (CO) sections
-- Configurable 3, 5, or 10 attempts per exercise
+- Configurable 2, 3, 5, or 10 attempts per exercise
 - Exercise and overall completion tracking
 - Search exercises by number
 - Hide completed exercises
