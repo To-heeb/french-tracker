@@ -151,7 +151,7 @@
     const exerciseNumbers = [...Array.from({ length: 40 }, (_, i) => i + 1), 43, 44, 45, 46, 47, 48, 194, 195];
     window.section = 'CE';
     window.attemptsCount = 5;
-    window.hideDone = false;
+    window.hideDone = localStorage.getItem('tcf_hide_done') === 'true';
     window.data = {};
 
     function toggleTheme() {
@@ -175,7 +175,7 @@
 
     function toggleHideDone() {
         window.hideDone = !window.hideDone;
-        document.getElementById('hideDoneBtn').innerText = window.hideDone ? "Hiding Done" : "Show All";
+        localStorage.setItem('tcf_hide_done', window.hideDone);
         render();
     }
 
@@ -203,6 +203,7 @@
     }
 
     window.render = function() {
+        document.getElementById('hideDoneBtn').innerText = window.hideDone ? "Hiding Done" : "Show All";
         document.getElementById('attemptSelector').value = window.attemptsCount;
         document.documentElement.style.setProperty('--cols', window.attemptsCount);
         document.getElementById('sync-status').innerHTML = window.currentUser ? '<span style="color:var(--success)">● Cloud Sync Active</span>' : '● Local Only';
