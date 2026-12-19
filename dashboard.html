@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#172b28">
+<title>TCF Canada · Focus sessions</title>
+<style>
+:root{--ink:#192c29;--muted:#60706c;--paper:#f5f5ef;--card:#fff;--line:#dde4dd;--green:#1d654f;--lime:#d8f28f;--writing:#3d62a8;--oral:#19735d;--comp:#a16a21;--shadow:0 8px 32px #203c2d0a}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}button,select{font:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid #9cb663;outline-offset:3px}button:disabled{cursor:default;opacity:.45}button{touch-action:manipulation}h1,h2,h3,p{margin:0}button,select{border-radius:10px}.wrap{max-width:1160px;margin:auto;padding:28px 24px 50px}.header{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:24px}.brand{display:flex;gap:13px;align-items:center}.logo{width:46px;height:46px;border-radius:15px;background:var(--green);color:white;display:grid;place-items:center;font-size:23px;font-weight:800}.kicker{font-size:12px;font-weight:700;color:var(--green);letter-spacing:.09em;text-transform:uppercase}h1{font-size:clamp(22px,4vw,32px);letter-spacing:-.035em;line-height:1.2}.sub{color:var(--muted);font-size:13px;margin-top:5px}.pill{padding:7px 13px;background:#e5eddb;border-radius:25px;font-size:12px;font-weight:700;color:#3b603d;white-space:nowrap}.stats{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:12px;margin-bottom:20px}.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:19px 20px;box-shadow:var(--shadow)}.stat label{display:block;color:var(--muted);font-size:12px;font-weight:650}.stat strong{display:block;font-size:27px;line-height:1.3;letter-spacing:-.035em;margin-top:5px}.stat small{color:var(--muted);font-size:12px}.progress{height:7px;border-radius:9px;background:#e8eee7;margin:12px 0 0;overflow:hidden}.progress>div{height:100%;background:var(--green);border-radius:9px;transition:width .25s}.layout{display:grid;grid-template-columns:minmax(310px,.86fr) minmax(0,1.14fr);gap:18px;align-items:start}.focus{background:#172f2a;color:#fafbf3;border-radius:22px;padding:24px;position:sticky;top:18px;box-shadow:0 12px 25px #172f2a12}.focus-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.focus .kicker{color:#b5d5b7}.mode{background:#ffffff14;padding:6px 11px;border-radius:18px;font-size:12px;color:#e1f1d9;font-weight:650}.focus h2{font-size:23px;letter-spacing:-.025em;margin-top:15px;line-height:1.3}.focus p{color:#c6d4c9;font-size:13px;min-height:39px;margin-top:7px}.ring{--angle:0deg;display:grid;place-items:center;width:220px;height:220px;border-radius:50%;margin:26px auto 24px;background:conic-gradient(var(--lime) var(--angle),#ffffff16 0deg);padding:8px}.ring-inner{background:#172f2a;border-radius:50%;height:100%;width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center}.time{font-variant-numeric:tabular-nums;font-size:53px;font-weight:760;letter-spacing:-.06em;line-height:1}.ring-label{font-size:11px;color:#b5c5b8;text-transform:uppercase;letter-spacing:.12em;margin-top:10px}.controls{display:flex;gap:9px}.primary{border:0;background:var(--lime);color:#223b21;font-weight:750;padding:13px 15px;flex:1}.primary:hover{background:#e2ffa0}.secondary{background:#ffffff09;border:1px solid #ffffff36;color:#fff;padding:12px 15px;font-weight:600}.secondary:hover{background:#ffffff18}.link-btn{background:none;border:0;color:#c6d4c9;font-size:13px;padding:10px 0;text-decoration:underline;text-underline-offset:3px}.focus-foot{display:flex;align-items:center;justify-content:space-between;margin-top:13px;gap:12px;flex-wrap:wrap}.focus-foot span{font-size:12px;color:#c5d4c4}.next{border-top:1px solid #ffffff1d;margin-top:12px;padding-top:15px;font-size:13px;color:#c5d4c4}.next b{color:#fff}.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:21px;box-shadow:var(--shadow)}.panel-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.panel h2{font-size:21px;letter-spacing:-.025em}.panel .sub{margin-top:2px}.settings{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 16px;padding-bottom:16px;border-bottom:1px solid var(--line)}.setting{flex:1;min-width:130px}.setting label{font-size:11px;color:var(--muted);font-weight:700;display:block;margin-bottom:5px}select{width:100%;border:1px solid var(--line);padding:8px 9px;background:#f7f8f4;color:var(--ink);font-size:13px}.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:11px;margin:0 0 14px}.legend span{display:flex;align-items:center;gap:5px}.dot{width:9px;height:9px;border:1px solid #ccc;border-radius:3px;background:#f4f5f0}.dot.current{background:#e7f0cc;border:1px solid var(--green)}.dot.done{background:var(--green);border-color:var(--green)}.group{border:1px solid var(--line);border-radius:14px;padding:13px;margin-top:9px;--accent:var(--green)}.group[data-type="writing"]{--accent:var(--writing)}.group[data-type="oral"]{--accent:var(--oral)}.group[data-type="comp"]{--accent:var(--comp)}.group-head{display:flex;align-items:center;gap:10px}.group-icon{width:34px;height:34px;border-radius:10px;background:color-mix(in srgb,var(--accent),white 88%);color:var(--accent);display:grid;place-items:center;font-size:16px;font-weight:800;flex:none}.group-text{flex:1;min-width:0} .group-title{font-size:14px;font-weight:700;line-height:1.35}.group-sub{font-size:11px;color:var(--muted)}.group-count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.tiles{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}.tile{height:38px;min-width:44px;flex:1;max-width:72px;border:1px solid var(--line);background:#f8f9f6;color:#56665f;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:3px;position:relative;transition:background .15s}.tile:hover{background:#e9efe2}.tile.active{border:2px solid var(--green);background:#e8f0d4;color:#25543a}.tile.complete{background:var(--accent);border-color:var(--accent);color:white}.tile.recommended:not(.active):not(.complete):after{position:absolute;right:3px;top:3px;content:'';width:5px;height:5px;border-radius:50%;background:var(--green)}.panel-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px}.reset{border:0;background:none;color:#8b534b;padding:7px 0;font-size:12px;text-decoration:underline}.hint{font-size:12px;color:var(--muted)}.notice{margin-top:17px;background:#eaf0e5;border-radius:12px;padding:12px 15px;color:#4b6250;font-size:12px}.notice b{color:#294632}#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%) translateY(120px);opacity:0;padding:11px 17px;background:#192c29;color:white;border-radius:12px;font-size:13px;box-shadow:0 8px 30px #0003;transition:.25s;z-index:9;max-width:90vw;text-align:center}#toast.show{transform:translateX(-50%) translateY(0);opacity:1}dialog{border:1px solid var(--line);border-radius:18px;max-width:380px;width:90%;padding:24px;color:var(--ink);box-shadow:0 20px 70px #0003}dialog::backdrop{background:#172f2a70}dialog h2{font-size:20px;margin-bottom:7px}dialog p{font-size:14px;color:var(--muted)}.dialog-actions{display:flex;gap:10px;margin-top:20px}.dialog-actions button{flex:1;border:1px solid var(--line);background:white;padding:10px}.dialog-actions .danger{background:#a14236;border-color:#a14236;color:white}
+@media(max-width:750px){.wrap{padding:18px 13px 30px}.header{margin-bottom:18px}.header .pill{display:none}.logo{width:40px;height:40px;font-size:20px}.stats{gap:7px;margin-bottom:12px;grid-template-columns:1.15fr 1fr 1fr}.stat{padding:12px 10px;border-radius:12px}.stat strong{font-size:21px}.stat label,.stat small{font-size:10px}.layout{display:flex;flex-direction:column;gap:13px}.focus,.panel{width:100%;position:static;border-radius:18px;padding:18px}.ring{width:190px;height:190px;margin:16px auto}.time{font-size:46px}.focus h2{font-size:21px;margin-top:12px}.focus p{min-height:0}.tile{min-width:35px}.panel-head h2{font-size:20px}.notice{margin-top:9px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="header">
+<div class="brand"><div class="logo" aria-hidden="true">⚡</div><div><div class="kicker">TCF Canada</div><h1>Revision dashboard</h1><p class="sub">30-minute focus sessions · your personal revision plan</p></div></div>
+<div class="pill">27 sessions · 13h 30m study</div>
+</header>
+<section class="stats" aria-label="Study progress">
+<div class="stat"><label>Sessions completed</label><strong id="sessionsDone">0 / 27</strong><div class="progress" role="progressbar" id="progress" aria-label="Sessions completed" aria-valuemin="0" aria-valuemax="27" aria-valuenow="0"><div id="progressFill" style="width:0%"></div></div></div>
+<div class="stat"><label>Study completed</label><strong id="studied">0m</strong><small>of 13h 30m</small></div>
+<div class="stat"><label>Time remaining</label><strong id="remaining">13h 30m</strong><small>Study time only</small></div>
+</section>
+<div class="layout">
+<section class="focus" aria-labelledby="activeTitle">
+<div class="focus-head"><div class="kicker" id="focusKicker">Your focus session</div><span class="mode" id="modeBadge">Ready</span></div>
+<h2 id="activeTitle">Expression orale · Tâche 3</h2><p id="activeDescription">Choose a subject, prepare your points, speak, then review your recording.</p>
+<div class="ring" id="timerRing"><div class="ring-inner"><div id="timer" class="time" role="timer">30:00</div><div class="ring-label" id="timerLabel">Focus minutes</div></div></div>
+<div class="controls"><button id="startBtn" class="primary">Start focus</button><button id="restartBtn" class="secondary" title="Restart the current timer">↻ Reset</button></div>
+<div class="focus-foot"><button class="link-btn" id="completeBtn">Mark session complete</button><span id="sessionInfo"></span></div>
+<div class="next" id="nextInfo"></div>
+</section>
+<section class="panel">
+<div class="panel-head"><div><h2>Your study sessions</h2><p class="sub">Tap any numbered session to choose it.</p></div></div>
+<div class="settings">
+<div class="setting"><label for="order">Session order</label><select id="order"><option value="mix">Mix skills</option><option value="original">Original order</option></select></div>
+<div class="setting"><label for="breakLength">Break between sessions</label><select id="breakLength"><option value="3">3 minutes</option><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="15">15 minutes</option></select></div>
+</div>
+<div class="legend"><span><i class="dot"></i> To do</span><span><i class="dot current"></i> Selected</span><span><i class="dot done"></i> Completed</span></div>
+<div id="groups"></div>
+<div class="panel-foot"><span class="hint" id="saveStatus">Progress saved on this device</span><button class="reset" id="resetAll">Reset all progress</button></div>
+</section>
+</div>
+<div class="notice"><b id="fullTime">Full plan with breaks: 15h 40m.</b> You can spread the sessions over several days. Pause and resume at any time.</div>
+</main>
+<div id="toast" role="status"></div>
+<dialog id="confirmDialog"><h2 id="dialogTitle">Reset your progress?</h2><p id="dialogText"></p><div class="dialog-actions"><button id="dialogCancel">Cancel</button><button id="dialogConfirm" class="danger">Confirm</button></div></dialog>
+<script>
+"use strict";
+const groups=[
+ {id:"ceco",type:"comp",icon:"C",title:"Compréhension écrite et orale",count:2,detail:"Practise reading or listening, then review mistakes."},
+ {id:"ee3",type:"writing",icon:"É",title:"Expression écrite · Tâche 3",count:6,detail:"Practise comparing the two viewpoints and developing your own opinion."},
+ {id:"ee2",type:"writing",icon:"É",title:"Expression écrite · Tâche 2",count:4,detail:"Write a response to a prompt, then check the task requirements and grammar."},
+ {id:"eo2",type:"oral",icon:"O",title:"Expression orale · Tâche 2",count:4,detail:"Practise asking relevant questions and interacting naturally in a role-play."},
+ {id:"eo1",type:"oral",icon:"O",title:"Expression orale · Tâche 1",count:1,detail:"Practise introducing yourself and answering follow-up questions."},
+ {id:"eo3",type:"oral",icon:"O",title:"Expression orale · Tâche 3",count:8,detail:"Choose a subject, prepare your points, speak, then review your recording."},
+ {id:"ee1",type:"writing",icon:"É",title:"Expression écrite · Tâche 1",count:2,detail:"Practise writing short messages that meet the prompt and audience."}
+];
+const items=groups.flatMap(g=>Array.from({length:g.count},(_,i)=>({id:g.id+"-"+(i+1),number:i+1,g})));
+const find=id=>items.find(x=>x.id===id);
+const original=items.map(x=>x.id);
+// Alternate oral, written and comprehension where possible, while rotating within each skill.
+const mixed=[];const types=["oral","writing","comp"];const queues={};
+types.forEach(t=>{let gs=groups.filter(g=>g.type===t).sort((a,b)=>b.count-a.count);queues[t]=[];for(let i=1;i<=Math.max(...gs.map(g=>g.count));i++)for(const g of gs)if(i<=g.count)queues[t].push(g.id+"-"+i);});
+while(mixed.length<items.length){for(const t of types)if(queues[t].length)mixed.push(queues[t].shift());}
+const KEY="tcf-focus-dashboard-v1", FOCUS=1800;
+const initial=()=>({done:[],active:mixed[0],choice:"mix",breakLength:5,phase:"focus",left:FOCUS,deadline:null,breakAfter:null});
+let state=initial(),storageOK=true;
+try{let x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.done)){state={...initial(),...x};state.done=[...new Set(state.done)].filter(id=>find(id));if(!find(state.active))state.active=null;if(!["focus","break"].includes(state.phase))state.phase="focus";if(!["mix","original"].includes(state.choice))state.choice="mix";if(![3,5,10,15].includes(state.breakLength))state.breakLength=5;if(!Number.isFinite(state.left))state.left=FOCUS;if(state.deadline!==null&&!Number.isFinite(state.deadline))state.deadline=null;}}catch{storageOK=false}
+const $=id=>document.getElementById(id);
+const order=()=>state.choice==="original"?original:mixed;
+const next=(exclude=null)=>order().find(id=>!state.done.includes(id)&&id!==exclude)||null;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch{storageOK=false;} $("saveStatus").textContent=storageOK?"Progress saved on this device":"Progress cannot be saved in this browser";}
+function duration(min){let h=Math.floor(min/60),m=min%60;return (h?h+"h":"")+(h&&m?" ":"")+(m?m+"m":h?"":"0m");}
+function time(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");}
+function currentSeconds(){return Math.max(0,state.deadline?Math.ceil((state.deadline-Date.now())/1000):state.left);}
+function select(id){state.active=id;state.phase="focus";state.left=FOCUS;state.deadline=null;state.breakAfter=null;save();render();}
+let toastTimer;function toast(message){$("toast").textContent=message;$("toast").classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>$("toast").classList.remove("show"),4000);}
+let audio;
+function initSound(){try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();if(audio.state==="suspended")audio.resume();}catch{}}
+function chime(){try{if(!audio)return;[523,659,784].forEach((f,i)=>{let o=audio.createOscillator(),g=audio.createGain(),t=audio.currentTime+i*.19;o.frequency.value=f;o.connect(g);g.connect(audio.destination);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.10,t+.025);g.gain.exponentialRampToValueAtTime(.001,t+.20);o.start(t);o.stop(t+.22);});}catch{}}
+function complete(){if(!state.active||state.done.includes(state.active))return;initSound();state.done.push(state.active);state.breakAfter=state.active;state.deadline=null;state.active=next();if(state.active){state.phase="break";state.left=state.breakLength*60;toast("Session complete! Take a short break.");}else{state.phase="focus";state.left=0;toast("All 27 sessions completed!");}save();render();chime();}
+function finishBreak(){state.phase="focus";state.left=FOCUS;state.deadline=null;state.breakAfter=null;if(!state.active||state.done.includes(state.active))state.active=next();save();render();}
+function tick(){if(state.deadline&&currentSeconds()<=0){if(state.phase==="focus")complete();else{finishBreak();chime();toast("Break complete. Ready for your next session.");}}else renderTimer();}
+function renderTimer(){let seconds=currentSeconds();let total=state.phase==="break"?state.breakLength*60:FOCUS;let angle=state.done.length===items.length?360:(1-Math.min(total,seconds)/total)*360;$("timer").textContent=time(seconds);$("timerRing").style.setProperty("--angle",angle+"deg");document.title=(state.deadline?time(seconds)+" · ":"")+"TCF Canada · Focus sessions";}
+function render(){let n=state.done.length,all=n===items.length,cur=find(state.active),isBreak=state.phase==="break",running=!!state.deadline;
+ $("sessionsDone").textContent=n+" / "+items.length;$("progressFill").style.width=(n/items.length*100)+"%";$("progress").setAttribute("aria-valuenow",n);$("studied").textContent=duration(n*30);$("remaining").textContent=duration((items.length-n)*30);
+ $("focusKicker").textContent=all?"Plan complete":isBreak?"Time to recharge":"Your focus session";$("modeBadge").textContent=all?"Finished":running?"Running":currentSeconds()<(isBreak?state.breakLength*60:FOCUS)?"Paused":"Ready";
+ $("activeTitle").textContent=all?"Bravo, Toheeb!":isBreak?"Take a short break":cur?cur.g.title:"Select a session";
+ $("activeDescription").textContent=all?"You completed all 27 focus sessions.":isBreak?"Step away from your notes, stretch or drink some water.":cur?cur.g.detail:"Choose a session from the study plan.";
+ $("timerLabel").textContent=all?"Completed":isBreak?"Break minutes":"Focus minutes";
+ $("startBtn").textContent=running?"Pause":all?"All sessions complete":isBreak?(currentSeconds()<state.breakLength*60?"Resume break":"Start break"):(currentSeconds()<FOCUS?"Resume focus":"Start focus");
+ $("startBtn").disabled=all||(!isBreak&&!cur);$("restartBtn").disabled=all||(!isBreak&&!cur);
+ $("completeBtn").textContent=isBreak?"Skip break":"Mark session complete";$("completeBtn").hidden=all||(!isBreak&&!cur);
+ $("sessionInfo").textContent=all?"13h 30m studied":isBreak?state.breakLength+"-minute break":cur?"Session "+cur.number+" of "+cur.g.count:"";
+ let upcoming=isBreak?cur:find(next(state.active));$("nextInfo").innerHTML=all?"Enjoy your well-earned rest.":upcoming?"Up next: <b>"+upcoming.g.title+" · "+upcoming.number+"/"+upcoming.g.count+"</b>":"Last session of your plan.";
+ $("order").value=state.choice;$("breakLength").value=String(state.breakLength);$("breakLength").disabled=isBreak&&currentSeconds()!==state.breakLength*60;
+ $("fullTime").textContent="Full plan with breaks: "+duration(810+26*state.breakLength)+".";
+ $("groups").innerHTML=groups.map(g=>{let done=items.filter(i=>i.g.id===g.id&&state.done.includes(i.id)).length;return '<article class="group" data-type="'+g.type+'"><div class="group-head"><div class="group-icon" aria-hidden="true">'+g.icon+'</div><div class="group-text"><div class="group-title">'+g.title+'</div><div class="group-sub">'+duration(g.count*30)+' · '+g.count+' × 30 min</div></div><div class="group-count">'+done+'/'+g.count+'</div></div><div class="tiles">'+items.filter(i=>i.g.id===g.id).map(i=>{let done=state.done.includes(i.id),active=!done&&i.id===state.active;return '<button class="tile '+(done?"complete":active?"active":"")+'" data-id="'+i.id+'" aria-label="'+g.title+', session '+i.number+(done?", completed":active?", selected":"")+'" aria-pressed="'+(done||active)+'" title="'+(done?"Completed — tap to undo":"Choose session "+i.number)+'">'+(done?"✓ ":"")+String(i.number).padStart(2,"0")+'</button>';}).join("")+'</div></article>';}).join("");
+ renderTimer();
+}
+let pendingAction=null;function ask(title,message,label,action){$("dialogTitle").textContent=title;$("dialogText").textContent=message;$("dialogConfirm").textContent=label;pendingAction=action;$("confirmDialog").showModal();}
+$("dialogCancel").onclick=()=>{$("confirmDialog").close();pendingAction=null;};$("dialogConfirm").onclick=()=>{let action=pendingAction;$("confirmDialog").close();pendingAction=null;if(action)action();};
+$("groups").addEventListener("click",e=>{let tile=e.target.closest(".tile");if(!tile)return;let id=tile.dataset.id;if(state.done.includes(id)){ask("Reopen session?","This will remove the 30 minutes from completed progress.","Reopen",()=>{state.done=state.done.filter(x=>x!==id);if(!state.active)select(id);else{save();render();}toast("Session reopened.");});return;}if(id===state.active&&state.phase==="focus")return;if(state.deadline||currentSeconds()<(state.phase==="break"?state.breakLength*60:FOCUS)||state.phase==="break"){ask("Switch sessions?","Your current unfinished timer will be reset. Completed sessions will be kept.","Switch",()=>select(id));}else select(id);});
+$("startBtn").onclick=()=>{initSound();if(state.deadline){state.left=currentSeconds();state.deadline=null;}else{state.deadline=Date.now()+state.left*1000;}save();render();};
+$("restartBtn").onclick=()=>{state.deadline=null;state.left=state.phase==="break"?state.breakLength*60:FOCUS;save();render();};
+$("completeBtn").onclick=()=>{if(state.phase==="break"){finishBreak();return;}if(currentSeconds()>0)ask("Mark this session complete?","Use this when you have finished this 30-minute session outside the timer.","Complete",complete);else complete();};
+$("order").onchange=e=>{state.choice=e.target.value;if(state.phase==="focus"&&!state.deadline&&state.left===FOCUS){state.active=next();}if(state.phase==="break")state.active=next();save();render();};
+$("breakLength").onchange=e=>{state.breakLength=Number(e.target.value);if(state.phase==="break"){state.left=state.breakLength*60;state.deadline=null;}save();render();};
+$("resetAll").onclick=()=>ask("Reset all progress?","This clears all completed sessions and resets your timer. Your break and order preferences stay the same.","Reset all",()=>{let {choice,breakLength}=state;state={...initial(),choice,breakLength};state.active=next();save();render();toast("Progress reset.");});
+if(state.done.length===items.length){state.active=null;state.phase="focus";state.deadline=null;state.left=0;}else if(!state.active||state.done.includes(state.active)){state.active=next();state.phase="focus";state.deadline=null;state.left=FOCUS;}
+save();render();tick();setInterval(tick,250);document.addEventListener("visibilitychange",tick);
+</script>
+</body>
+</html>
